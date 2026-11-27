@@ -1,0 +1,33 @@
+@import "tailwindcss";
+
+:root {
+  color-scheme: dark;
+}
+
+@theme inline {
+  --color-bg: #0c0c0c;
+  --color-ink: #e8e8e6;
+  --color-muted: #9a9a96;
+  --color-faint: #6b6b68;
+  --color-border: rgba(255, 255, 255, 0.1);
+  --color-border2: rgba(255, 255, 255, 0.2);
+  --font-sans: var(--font-inter);
+}
+
+body {
+  background: var(--color-bg);
+  color: var(--color-ink);
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+a {
+  text-underline-offset: 3px;
+  text-decoration-color: var(--color-border2);
+}
+
+a:hover {
+  text-decoration-color: var(--color-ink);
+}
